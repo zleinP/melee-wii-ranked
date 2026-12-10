@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melee for the Wii: Slippi Online &amp; Ranked</title>
+<meta name="description" content="Play Super Smash Bros. Melee with rollback netcode and Slippi Ranked on a homebrewed Wii.">
+<style>
+:root{--bg:#0e1116;--card:#171c24;--text:#e8ecf2;--muted:#9aa5b5;--accent:#4ade80;--line:#273040}
+@media (prefers-color-scheme:light){:root{--bg:#f5f7fa;--card:#fff;--text:#161b22;--muted:#586374;--accent:#15803d;--line:#d8dee8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2.2rem;line-height:1.2;margin:.2em 0}
+h2{margin-top:2em;font-size:1.3rem}
+.tag{color:var(--accent);font-weight:600;letter-spacing:.08em;font-size:.8rem;text-transform:uppercase}
+.lead{color:var(--muted);font-size:1.1rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+a.btn{background:var(--accent);color:#06210f;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none}
+a.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card b{display:block;margin-bottom:4px}
+ol li{margin:.5em 0}
+a{color:var(--accent)}
+footer{margin-top:3em;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">Wii homebrew</div>
+<h1>Melee for the Wii</h1>
+<p class="lead">Super Smash Bros. Melee with rollback netcode and Slippi Ranked, running on a homebrewed Wii.</p>
+
+<div class="btns">
+<a class="btn" href="https://github.com/wize-logic/melee-wii/releases">Download latest release</a>
+<a class="btn alt" href="https://github.com/wize-logic/melee-wii">View on GitHub</a>
+<a class="btn alt" href="https://slippi.gg">Slippi.gg</a>
+</div>
+
+<h2>Features</h2>
+<div class="grid">
+<div class="card"><b>Rollback netcode</b>Smooth online play even with late inputs.</div>
+<div class="card"><b>Slippi Ranked</b>Queue with your Slippi account and climb the leaderboards.</div>
+<div class="card"><b>Replays</b>Games can be saved as .slp files for later review.</div>
+<div class="card"><b>Runs on the Wii</b>No PC needed to play once everything is on your SD card.</div>
+</div>
+
+<h2>What you need</h2>
+<ul>
+<li>A Wii with homebrew installed (Homebrew Channel)</li>
+<li>An SD card or USB drive</li>
+<li>A wired USB LAN adapter (Wii Wi-Fi is too slow for online play)</li>
+<li>Your own legally obtained copy of Melee (see below)</li>
+<li>A free Slippi account for online and ranked</li>
+</ul>
+
+<h2>Quick start</h2>
+<ol>
+<li>Download the latest zip from the <a href="https://github.com/wize-logic/melee-wii/releases">Releases page</a>.</li>
+<li>Extract it onto the root of your SD card.</li>
+<li>Add your own Melee image to the games folder.</li>
+<li>Plug in the LAN adapter and launch from the Homebrew Channel.</li>
+<li>Sign in with your Slippi account, then choose Ranked.</li>
+</ol>
+<p>Follow the release notes for exact folder names and version-specific steps, since these can change between releases.</p>
+
+<h2>Related projects</h2>
+<ul>
+<li><a href="https://github.com/2gifts/SlippWii/releases">SlippWii</a>: Slippi on Wii via Nintendont, with rollback handling.</li>
+<li><a href="https://github.com/project-slippi">Project Slippi</a>: the Slippi team behind the netcode, launcher and ranked mode.</li>
+</ul>
+
+<footer>
+This is a fan community page and is not affiliated with or endorsed by Nintendo or Slippi. No game files are hosted here. Super Smash Bros. Melee belongs to Nintendo, HAL Laboratory and their respective owners. You must supply your own legally obtained copy.
+</footer>
+</main>
+</body>
+</html>
